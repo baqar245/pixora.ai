@@ -1,2 +1,2 @@
 # pixora.ai
-sigma ligma suck my balls
+uwu :3
